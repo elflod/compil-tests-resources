@@ -11,6 +11,7 @@ drop 1
 push 1
 dup
 set 0
+drop 1
 .loop0
 get 0
 push 10
@@ -42,6 +43,7 @@ push 1
 add
 dup
 set 0
+drop 1
 jump skipelse0
 .ifend0
 jump loopend0
@@ -55,6 +57,7 @@ dbg
 push 1
 dup
 set 0
+drop 1
 .loop1
 get 0
 push 15
@@ -106,6 +109,7 @@ push 1
 add
 dup
 set 0
+drop 1
 jump skipelse2
 .ifend2
 jump loopend1
