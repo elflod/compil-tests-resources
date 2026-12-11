@@ -3,6 +3,7 @@ resn 2
 push 0
 dup
 set 0
+drop 1
 .loop0
 get 0
 push 3
@@ -11,6 +12,7 @@ jumpf ifend0
 push 0
 dup
 set 1
+drop 1
 .loop1
 get 1
 push 3
@@ -33,6 +35,7 @@ push 1
 add
 dup
 set 1
+drop 1
 jump skipelse1
 .ifend1
 jump loopend1
@@ -44,6 +47,7 @@ push 1
 add
 dup
 set 0
+drop 1
 jump skipelse0
 .ifend0
 jump loopend0
